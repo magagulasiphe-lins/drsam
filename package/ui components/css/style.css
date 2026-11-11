@@ -1,0 +1,126 @@
+@import "./layout.css";
+@import "./components.css";
+@import "./utilities.css";
+
+@layer reset, theme, global;
+
+@layer reset {
+  /* Reset styles */
+  *,
+  ::before,
+  ::after {
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+  }
+
+  *,
+  *::before,
+  *::after {
+    @media (prefers-reduced-motion: reduce) {
+      animation-duration: 0.01ms !important;
+      animation-iteration-count: 1 !important;
+      transition-duration: 0.01ms !important;
+      scroll-behavior: auto !important;
+    }
+}
+
+  button,
+  input,
+  select,
+  textarea {
+    font-family: inherit;
+  }
+
+  img,
+  picture,
+  canvas,
+  svg {
+    display: block;
+    max-inline-size: 100%;
+    block-size: auto;
+  }
+}
+
+@layer theme {
+  :root {
+    --dr-sam-color: oklch(41% 0.14 357deg);
+    --burgundy-light-90: oklch(91% 0.165 357deg);
+    --burgundy-light-80: oklch(80% 0.165 357deg);
+    --burgundy-light-70: oklch(70% 0.165 357deg);
+    --burgundy-light-60: oklch(60% 0.165 357deg);
+    --burgundy-mid-55: oklch(55% 0.165 357deg);
+    --burgundy-mid-50: oklch(50% 0.165 357deg);
+    --burgundy-dark-40: oklch(40% 0.165 357deg);
+
+    --dark-font-color: oklch(14% 0.01 357deg);
+    --light-font-color: oklch(93% 0.01 357deg);
+
+    --light-background-color: oklch(94% 0.0136 0deg);
+    --dark-background-color: oklch(14% 0.01 357deg);
+
+    --color-logo-light: oklch(93% 0.01 357deg);
+    --color-logo-dark: oklch(14% 0.01 357deg);
+
+    --link-color: oklch(54.41% 0.2546 275.3deg);
+    --link-visited-color: var(--burgundy-light-70);
+    --link-hover-color: var(--burgundy-light-60);
+    --link-active-color: var(--button-bg-color);
+
+    --ok-color: oklch(70.18% 0.1828 138.71deg);
+    --no-color: oklch(65.33% 0.2146 13.76deg);
+
+    --tile-active-bg-color: oklch(71% 0.17 357deg);
+    --tile-one-below-bg-color: oklch(80% 0.14 357deg);
+    --tile-two-below-bg-color: oklch(90% 0.0555 357deg);
+
+    --button-bg-color: oklch(61% 0.21 357deg);
+
+    --footer-background-color: oklch(41% 0.14 357deg);
+  }
+
+  a:link {
+    text-decoration: none;
+  }
+}
+
+@layer global {
+    body {
+        font-family: "Montserrat", "Helvetica", sans-serif;
+        font-size: clamp(0.9rem, 0.5svw + 0.6em, 1.125rem);
+        line-height: 1.5;
+        color: var(--dark-font-color);
+        background-color: var(--light-background-color);
+    }
+
+    .stack > * + * {
+        padding-block-start: 1.0em;
+    }
+
+    h1,
+    h2,
+    h3,
+    h4 {
+        font-family: "Prata", "Georgia", serif;
+        font-size: clamp(1.2rem, 2.4svw, 1.5rem);
+    }
+
+    h5,
+    h6 {
+      font-family: "Prata", "Georgia", serif;
+      font-size: 0.8rem;
+    }
+    a:link {
+      color: var(--link-color);
+    }
+    a:visited {
+      color: var(--link-visited-color);
+    }
+    a:hover {
+      color: var(--link-hover-color);
+      text-decoration: underline;
+    }
+    a:active {
+      color: var(--link-active-color);
+    }
+}

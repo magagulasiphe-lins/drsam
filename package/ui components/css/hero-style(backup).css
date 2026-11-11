@@ -1,0 +1,99 @@
+.hero-container {
+    height: 300vh;
+}
+
+/* Keeps carousel in view whil the page scrolls. */
+.hero-sticky {
+    position: sticky;
+    top: 0;
+    height: 100vh;
+    overflow: hidden;
+}
+
+.carousel {
+    display: flex;
+    width: 300vw;
+    height: 100%;
+
+    overflow-x: auto;
+    overflow-y: hidden;
+
+    scroll-behavior: smooth;
+
+    /*makes alignment on horizontal scroll*/
+    overscroll-behavior: contain;
+    scroll-snap-type: x mandatory;
+
+    /*hide scrollbar keep swipe functionr*/
+    scrollbar-width: none;
+    -ms-overflow-style: none;
+
+    /*Allow horizontal swiping on touch screens*/
+    touch-action: pan-x pan-y;
+
+    /*Bind horizontal animation to the vertical scrollbar*/
+    animation: move-horizontal linear both;
+    animation-timeline: scroll(root block);
+
+}
+
+
+/*hide scrollbar keep swipe chrome, safari, opera*/
+.carousel::-webkit-scrollbar {
+    display: none;
+}
+
+.flex-item {
+    flex: 0 0 100%; /*flex: grow, shrink, basis makes fit 100%*/ 
+    inline-size: 100vw;
+    height: 100%;
+    min-width: 0;
+
+    /*snaps the start of the card to the container boundary*/
+    scroll-snap-align: start;
+    scroll-snap-stop: always;
+}
+
+
+/*define move-horizontal*/
+@keyframes move-horizontal {
+    from {
+        transform: translateX(0);
+    }
+    
+    to {
+        transform: translateX(-200vw);
+    }
+}
+
+/* CSS Overflow Module Level 5 built in buttons and pagination dots */
+.hero-sticky {
+    &::scroll-button(inline-start) { content: "←"; }
+    &::scroll-button(inline-end) { content: "→"; }
+}
+
+/* Native Dot Indicators/Pagination dots */
+.hero-sticky {
+    scroll-marker-group: after;
+}
+
+.flex-item {
+    /* Auto-generates an interactive pagination */
+    &::scroll-marker {
+        content: " ";
+        display: inline-block;
+        inline-size: 10px;
+        block-size: 10px;
+        border-radius: 50%;
+        background-color: gray;
+    }
+
+    /* Styles the indicator of current slide */
+    &::scroll-marker:target-current {
+        background-color: white;
+    }
+}
+/*
+.page-extender {
+    block-size: 300vh;
+}
