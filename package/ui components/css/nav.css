@@ -32,6 +32,12 @@
     left: 0.25em;
 }
 
+@media (min-width: 650px) {
+    .menu-toggle {
+        display: none;
+    }
+}
+
 .nav-items {
     display: none;
     list-style: none;
@@ -43,6 +49,14 @@
     z-index: 10;
 
     background-color: oklch(from var(--light-background-color) l c h / 0.9);
+}
+
+@media(min-width: 650px) {
+    .nav-items {
+        display: flex;
+        margin-block-start: 0;
+        background-color: transparent;
+    }
 }
 
 .nav.is-open .nav-items {

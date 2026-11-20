@@ -5,7 +5,7 @@
     justify-content: center;
 }
 
-.logo > img {
-    inline-size: clamp(7.5rem, 17.2vw, 14.7rem);
+.logo > a > img {
+    inline-size: 8rem /*clamp(7.5rem, 17.2vw, 14.7rem)*/;
     color: var(--color-logo-dark);
 }

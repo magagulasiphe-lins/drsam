@@ -18,3 +18,9 @@
 .no-style {
     list-style: none;
 }
+
+.flex {
+    display: flex;
+    justify-content: space-around;
+    align-items: center;
+}
