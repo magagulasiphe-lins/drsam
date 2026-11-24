@@ -15,11 +15,22 @@
     }
 }
 
+.flex-item {
+    display: grid;
+    grid-template-rows: subgrid;
+}
+
 .hero-slide {
     background-position: center;
     background-size: cover;
     padding: 20em 0.8em 1em;
     text-align: center;
+}
+
+@media (min-width: 650px) {
+    .hero-slide {
+        padding: 24em 0.8em 1em;
+    }
 }
 
 .slide-text {

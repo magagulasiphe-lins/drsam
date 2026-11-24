@@ -1,5 +1,5 @@
 .container {
-    margin-inline: 0.60em;
+    margin-inline: var(--content-margin);
 }
 
 main {

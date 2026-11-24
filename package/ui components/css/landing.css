@@ -85,6 +85,17 @@
     animation: bounce-bottom 3s infinite both,  fade-in-letter 0.4s linear 2.95s forwards;
 }
 
+@media (min-width: 650px) {
+    .scroll {
+        filter: none;
+        position: absolute;
+        top: 95vh;
+        left: 50%;
+        /*to truly center, pull it back by it's own width*/
+        transform: translateX(-50%);
+    }
+}
+
 @keyframes bounce-bottom {
     0% {
         transform: translateY(30px);

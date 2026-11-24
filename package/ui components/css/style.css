@@ -77,6 +77,8 @@
     --button-bg-color: oklch(61% 0.21 357deg);
 
     --footer-background-color: oklch(41% 0.14 357deg);
+
+    --content-margin: 0.6em;
   }
 
   a:link {

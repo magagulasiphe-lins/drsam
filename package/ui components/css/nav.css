@@ -56,6 +56,8 @@
         display: flex;
         margin-block-start: 0;
         background-color: transparent;
+        justify-content: center;
+        top: -1.4em;
     }
 }
 
@@ -76,6 +78,14 @@ nav.nav.is-open .menu-toggle::after {
     padding-block-end: 0.8em;
 }
 
+@media(min-width: 650px) {
+    .nav-items li {
+        width: auto;
+        padding-block-end: 0;
+        margin-inline: 1.5em;
+    }
+}
+
 .nav-items li:not(:last-child)::after {
     content: "";
     position: absolute;
@@ -84,6 +94,12 @@ nav.nav.is-open .menu-toggle::after {
     width: 50%;
     height: 1px;
     background-color: var(--burgundy-light-70);
+}
+
+@media(min-width: 650px) {
+    .nav-items li:not(:last-child)::after {
+        content: none;
+    }
 }
 
 .nav-items li > a {
