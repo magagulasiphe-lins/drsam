@@ -1,0 +1,28 @@
+.button {
+    border: none;
+    border-radius: 0.8em;
+    background-image: linear-gradient(to bottom right 
+        , var(--burgundy-light-60), var(--burgundy-mid-50));
+    box-shadow: 0px 4px 0px var(--burgundy-dark-40);
+    transition: all 0.2s ease-in-out;
+}
+
+.button > a {
+    text-decoration: none;
+    text-transform: uppercase;
+    font-weight: bold;
+    color: var(--light-font-color);
+    padding: 0.5em 1em;
+    display: inline-block;
+    cursor: pointer;
+}
+
+.button:hover {
+    background-image: linear-gradient(to bottom right 
+        , var(--burgundy-mid-55), var(--burgundy-light-70));
+}
+
+.button:active {
+    box-shadow: 0px 2px 0px var(--burgundy-dark-40);
+    transform: translateY(2px);
+}

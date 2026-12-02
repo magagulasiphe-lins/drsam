@@ -1,0 +1,16 @@
+.logo {
+    padding-block: 1em;
+    display: flex;
+    justify-content: center;
+}
+
+@media(min-width: 650px) {
+    .logo {
+        margin-block-end: 1em;
+    }
+}
+
+.logo > a > img {
+    inline-size: 8rem /*clamp(7.5rem, 17.2vw, 14.7rem)*/;
+    color: var(--color-logo-dark);
+}

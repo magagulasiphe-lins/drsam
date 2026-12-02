@@ -1,0 +1,143 @@
+.landing {
+    margin-top: 1.2em;
+}
+
+.landing-section {
+    overflow: clip;
+    position: relative;
+}
+
+.landing-section > picture > img {
+    block-size: 93vh;
+    max-inline-size: none;
+    position: relative;
+    left: 50%;
+    transform: translateX(-50%);
+    z-index: -1;
+}
+
+@media(min-width: 650px) {
+    .landing-section > picture > img {
+        inline-size: 100%;
+        block-size: auto;
+    }
+}
+
+.title {
+    display: block;
+    inline-size: 100%;
+    block-size: auto;
+    margin-block-start: 1.2em;
+    position: relative;
+}
+
+.landing-text {
+    position: absolute;
+    top: 80%;
+    margin-inline: 1em;
+}
+
+
+.title-text > h4 {
+    text-align: center;
+    background-color: oklch(from var(--light-background-color) l c h / 0.6);
+    inset-inline: 0;
+    margin-inline: 6em;
+
+    position: absolute;
+    bottom: 36%;
+}
+
+.letter {
+    display: inline-block;
+    opacity: 0;
+    will-change: opacity;
+    color: var(--burgundy-light-90);
+    /* Animated staggered delay for each letter */
+    animation: fade-in-letter 0.4s ease-out forwards;
+    animation-delay: calc(var(--i) * 0.05s);
+}
+
+.landing-text > p {
+    display: inline-block;
+    opacity: 0;
+    will-change: opacity;
+    /* Animate delay after h4 is finished */
+    animation: fade-in-letter 0.4s linear 3.15s forwards;
+}
+
+@keyframes fade-in-letter {
+    from {
+        opacity: 0;
+    }
+    to {
+        opacity: 1;
+    }
+}
+
+.scroll {
+    filter: invert(99%) sepia(3%) saturate(545%) hue-rotate(303deg) brightness(101%) contrast(94%);
+    position: relative;
+    top: -2.8em;
+    opacity: 0;
+    will-change: opacity;
+
+    /* Animation to take attention to scroll */
+    animation: bounce-bottom 3s infinite both,  fade-in-letter 0.4s linear 3.2s forwards;
+}
+
+@media (min-width: 650px) {
+    .scroll {
+        filter: none;
+        position: absolute;
+        top: 95vh;
+        left: 50%;
+        /*to truly center, pull it back by it's own width*/
+        transform: translateX(-50%);
+    }
+}
+
+@keyframes bounce-bottom {
+    0% {
+        transform: translateY(22px);
+        animation-timing-function: ease-in;
+    }
+    24% {
+        transform: translateY(18px);
+        animation-timing-function: ease-in;
+    }
+    65% {
+        transform: translateY(12px);
+        animation-timing-function: ease-in;
+    }
+    82% {
+        transform: translateY(6px);
+        animation-timing-function: ease-in;
+    }
+    93% {
+        transform: translateY(4px);
+        animation-timing-function: ease-in;
+    }
+    25%,
+    55%,
+    75%,
+    87% {
+        transform: translateY(0px);
+        animation-timing-function: ease-out;
+    }
+    100% {
+        transform: translateY(0px);
+        animation-timing-function: ease-out;
+    }
+}
+
+.scroll > img {
+    inset-inline: 0;
+    margin-inline: auto;
+    inline-size: 28px;
+    block-size: 28px;
+}
+
+.scroll.scrolled {
+    display: none;
+}

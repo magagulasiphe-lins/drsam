@@ -1,0 +1,26 @@
+.center {
+    justify-self: center;
+}
+
+.affiliation {
+    filter: grayscale(100%);
+    transition: filter 0.3s ease-in-out;
+}
+
+.affiliation:active {
+    filter: grayscale(0%);
+}
+
+.affiliation:hover {
+    filter: grayscale(0%);
+}
+
+.no-style {
+    list-style: none;
+}
+
+.flex {
+    display: flex;
+    justify-content: space-around;
+    align-items: center;
+}

@@ -1,0 +1,169 @@
+---
+layout: base.njk
+title: Homepage | Dr. Sam
+scripts:
+ - /js/hero-text.js
+ - /js/scroll.js
+ - /js/onepubparser.js
+---
+
+<main>
+    <div class="landing">
+        <section  class="landing-section" id="landing-section">
+            <div class="landing-text">
+<!--Update your delay "in landing.css, .landing-text > p and .scroll{}" with every change in h4 textContent"-->
+                <h4 id="hero-quote"><q>... injustice in health care is the most shocking and inhuman.</q></h4>
+                <p> Martin Luther King Jr.</p>
+            </div>
+            <picture>
+                <source media="(min-width: 1200px)" srcset="../images/dr-sam1350.webp">
+                <source media="(min-width: 650px)" srcset="../images/dr-sam800.webp">
+                <img src="{{ '/images/dr-sam690.webp' | url }}" alt="An image of Dr Sam" loading="lazy">
+            </picture>
+        </section>
+
+        <picture class="scroll" id="scroll">
+            <source media="(min-width: 650px)" srcset="../images/scroll-wide.svg">
+            <img src="{{ '/images/scroll-mobile.svg' | url }}" alt="Scroll">
+        </picture>
+    </div>
+
+    <div class="container">
+        <article class="stack">
+            <div class="carousel-container">
+                <section id="slide1" class="flex-item">
+                    <article class="hero-slide research">
+                        <div class="slide-text">
+                            <h1>Dr. Sam's Research</h1>
+                            <p>
+                                Explore the world of healthcare policy and mental health research with Dr. Samantha.
+                            </p>
+                        </div>
+                        <button type="button" class="button">
+                            <a class="read-more" href="{{ '/research/' | url }}">Read more</a>
+                        </button>
+                    </article>
+                </section>
+                <section id="slide2" class="flex-item">
+                    <article class="hero-slide pubs">
+                        <div class="slide-text">
+                            <h1>Dr. Sam's Publications</h1>
+                            <p>
+                                Discover Dr. Samantha's publications on healthcare policy and mental health research.
+                            </p>
+                        </div>
+                            <button type="button" class="button">
+                                <a class="read-more" href="{{ '/publications/' | url }}">Read more</a>
+                            </button>
+                        </article>
+                    </section>
+                    <section id="slide3" class="flex-item">
+                        <article class="hero-slide bio">
+                            <div class="slide-text">
+                                <h1>Dr. Sam's Bio</h1>
+                                <p>
+                                    Learn about Dr. Samantha's education, and experience in mental health research.
+                                </p>
+                            </div>
+                            <button type="button" class="button">
+                                <a class="read-more" href="{{ '/biography/' | url }}">Read more</a>
+                            </button>
+                        </article>
+                </section>
+            </div>
+
+            <div class="content-container bio">
+                <picture>
+                    <source media="(min-width: 650px)" srcset="{{ '/images/dr-sam-bio1350.webp' | url }}">
+                    <img src="{{ '/images/dr-sam-bio430.webp' | url }}" alt="Dr Samanatha during her PhD Graduation" 
+                    loading="lazy">
+                </picture>
+                <h4>
+                    Samantha Mhlanga, PhD &#40Wits&#41
+                </h4>
+                <p>
+                    Samantha is a postdoctoral fellow at the Centre for Health Policy, University of the
+                    Witwatersrand. Her PhD research focused on mental health residential care. Her 
+                    postdoctoral research builds on her PhD work and its findings, focusing on classifying 
+                    existing accommodation services and assessing the quality of supported accommodation 
+                    for people with serious mental illness in South Africa.
+                </p>
+            </div>
+
+            <div class="content-container research">
+                <picture>
+                    <source media="(min-width: 650px)" srcset="{{ '/images/library1350.webp' | url }}">
+                    <source media="(min-width: 450px)" srcset="{{ '/images/library800.webp' | url }}">
+                    <img src="{{ '/images/library450.webp' | url }}" alt="A picture of books in a library shelf" 
+                    loading="lazy">
+                </picture>
+                <h4>
+                    Research
+                </h4>
+                <p>
+                    Samantha's research is focused on mental health residential care. Her 
+                    postdoctoral research builds on her PhD work and its findings, focusing on classifying 
+                    existing accommodation services and assessing the quality of supported accommodation 
+                    for people with serious mental illness in South Africa.
+                </p>
+
+                <button type="button" class="button center">
+                    <a class="read-more" href="{{ '/research/' | url }}">Read more</a>
+                </button>
+            </div>
+
+            <div class="content-container publication">
+                <picture>
+                    <source media="(min-width: 1200px)" srcset="{{ '/images/school-of-public-health1800.webp' | url }}">
+                    <source media="(min-width: 650px)" srcset="{{ '/images/school-of-public-health1350.webp' | url }}">
+                    <source media="(min-width: 450px)" srcset="{{ '/images/school-of-public-health800.webp' | url }}">
+                    <img src="{{ '/images/school-of-public-health450.webp' | url }}" 
+                    alt="A picture of the roofline and sky at Wits Public Health Building" loading="lazy">
+                </picture>
+                <h4>
+                    Publications
+                </h4>
+                <div>
+                    <p>
+                        Samantha's latest publication.
+                    </p>
+                </div>
+                <div id="pubs-container">
+                    <p>
+                        Samantha's orcid record
+                    </p>
+                </div>
+
+                <button type="button" class="button center">
+                    <a class="read-more" href="{{ '/publications/' | url }}">Read more</a>
+                </button>
+            </div>
+
+            <div class="content-container contact">
+                <picture>
+                    <source media="(min-width: 650px)" srcset="{{ '/images/school-of-public-health1350.webp' | url }}">
+                    <source media="(min-width: 450px)" srcset="{{ '/images/school-of-public-health800.webp' | url }}">
+                    <img src="{{ '/images/school-of-public-health450.webp' | url }}" 
+                    alt="A picture of the roofline and sky at Wits Public Health Building" loading="lazy">
+                </picture>
+                <h4>
+                    Affiliations
+                </h4>
+                <p>
+                    Dr. Samantha is currently a Postdoctoral Fellow at the Centre for Health 
+                    Policy, University of the Witwatersrand. 
+                </p>
+                <p>
+                </p>
+
+                <button type="button" class="button center">
+                    <a class="read-more" href="{{ '/contact/' | url }}">Read more</a>
+                </button>
+            </div>
+
+            <div class="content-container linked-in">
+                
+            </div>
+        </article>
+    </div>
+</main>

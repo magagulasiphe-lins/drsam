@@ -1,0 +1,7 @@
+indent: yes
+indent-spaces: 2
+wrap: 0
+output-html: yes
+drop-empty-elements: no
+tidy-mark: no
+quiet: yes

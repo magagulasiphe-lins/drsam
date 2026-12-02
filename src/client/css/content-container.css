@@ -1,0 +1,19 @@
+.content-container > h4,
+h3,
+h2,
+h1 {
+    text-align: center;
+}
+
+.content-container {
+    display: grid;
+    gap: 0.4em;
+}
+
+@media(min-width: 450px) {
+    .wide {
+        display: flex;
+        justify-content: space-around;
+        align-items: center;
+    }
+}

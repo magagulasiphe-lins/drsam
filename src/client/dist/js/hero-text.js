@@ -1,0 +1,1 @@
+const textHero=document.getElementById(`hero-quote`),textString=textHero.textContent,splitLetters=textString.split(``);textHero.textContent=``,splitLetters.forEach((e,t)=>{let n=document.createElement(`span`);n.textContent=e===` `?`\xA0`:e,n.className=`letter`,n.style.setProperty(`--i`,t),textHero.appendChild(n)});

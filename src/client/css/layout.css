@@ -1,0 +1,8 @@
+.container {
+    margin-inline: var(--content-margin);
+}
+
+main {
+    margin-block-start: 1.0em;
+}
+

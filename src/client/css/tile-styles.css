@@ -1,0 +1,57 @@
+.carousel-container {
+    display: flex;
+    flex-direction: column;
+    align-items: center;
+    justify-content: center;
+    gap: 1em;
+    width: 100%;
+    margin-block-start: 1em;
+}
+
+@media (min-width: 650px) {
+    .carousel-container {
+        display: grid;
+        grid-template-columns: repeat(3, 1fr);
+        gap: 1em;
+    }
+}
+
+.flex-item {
+    display: grid;
+    grid-template-rows: subgrid;
+}
+
+.hero-slide {
+    background-position: center;
+    background-size: cover;
+    padding: 20em 0.8em 1em;
+    text-align: center;
+}
+
+@media (min-width: 650px) {
+    .hero-slide {
+        padding: 24em 0.8em 1em;
+    }
+}
+
+.slide-text {
+    background-color: oklch(from var(--dark-background-color) l c h / 0.30);
+    border-radius: 0.5em;
+    color: var(--light-font-color);
+}
+
+.hero-slide button {
+    margin-block-start: 1em;
+}
+
+.hero-slide.research {
+    background-image: url(../images/wits-school-of-public-health460.webp);
+}
+
+.hero-slide.pubs {
+    background-image: url(../images/wits-school-of-public-health-garden460.webp);
+}
+
+.hero-slide.bio {
+    background-image: url(../images/dr-sam.webp);
+}

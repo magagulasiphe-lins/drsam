@@ -1,0 +1,8 @@
+const LOCAL_API_URL=`../xml/orcid.xml`;async function fetchAndRenderOrcidWorks(){try{let e=await fetch(`../xml/orcid.xml`);if(!e.ok)throw Error(`Local file load failed`);let t=await e.text(),n=new DOMParser().parseFromString(t,`text/xml`).getElementsByTagNameNS(`*`,`work-summary`),r=document.getElementById(`pubs-container`);if(n.length===0){r.innerHTML=`<p>No publications found.</p>`;return}r.innerHTML=``;for(let e of n){let t=e.getElementsByTagNameNS(`*`,`title`)[0]?.textContent||`No Title`,n=e.getElementsByTagNameNS(`*`,`subtitle`)[0]?.textContent||``,i=e.getElementsByTagNameNS(`*`,`journal-title`)[0]?.textContent||`Unknown Journal`,a=e.getElementsByTagNameNS(`*`,`publication-date`)[0]?.getElementsByTagNameNS(`*`,`year`)[0]?.textContent||`No Year`,o=e.getElementsByTagNameNS(`*`,`external-ids`)[0],s=`No DOI`;if(o){let e=Array.from(o.getElementsByTagNameNS(`*`,`external-id`)).find(e=>e.getElementsByTagNameNS(`*`,`external-id-type`)[0]?.textContent===`doi`);e&&(s=e.getElementsByTagNameNS(`*`,`external-id-value`)[0]?.textContent||`No DOI`)}let c=document.createElement(`div`);c.classList.add(`publication`),c.innerHTML=`
+                <h5>${t}</h5>
+                ${n?`<small>${n}</small>`:``}
+                <p><em>${i}</em></p>
+                <p>${a}</p>
+                <p>DOI: ${s}</p>
+                </hr>
+            `,r.appendChild(c);break}}catch(e){console.error(`Failed to load ORCiD data:`,e),document.getElementById(`pubs-container`).innerHTML=`<p>Failed to load publications. Please try again later.</p>`}}document.addEventListener(`DOMContentLoaded`,fetchAndRenderOrcidWorks);

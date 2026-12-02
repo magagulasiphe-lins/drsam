@@ -1,0 +1,1 @@
+const menuToggle=document.getElementById(`menu-toggle`),nav=document.getElementById(`nav`),background=document.getElementById(`landing-section`);menuToggle.addEventListener(`click`,()=>{nav.classList.toggle(`is-open`)}),background.addEventListener(`click`,()=>{nav.classList.contains(`is-open`)&&nav.classList.remove(`is-open`)});

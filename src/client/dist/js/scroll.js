@@ -1,0 +1,1 @@
+scrollIcon=document.getElementById(`scroll`),document.addEventListener(`scroll`,e=>{scrollIcon.classList.add(`scrolled`)});
