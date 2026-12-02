@@ -47,6 +47,8 @@ Authorisation token: {
 }
 
 Request URI: https://pub.sandbox.orcid.org/v3.0/0009-0002-3426-4226/record
+##Updates
+1. Fix carousel! When Firefox adds support for css only carousel.
 
 ## Outstanding tasks
 1. create HTML
@@ -57,8 +59,9 @@ Request URI: https://pub.sandbox.orcid.org/v3.0/0009-0002-3426-4226/record
 6. launch (ship)
 
 ##update daily tasks
-fix carousel??
-add and style HTML below carousel
-create contacts and latest from linked in
+create contacts and add linkedin
 finish biography/research page
-add itemprop on contacts page
+fix research (title-text) on page headers with small strip image
+start website proper 
+start npx
+transfer images
